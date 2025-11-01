@@ -1,0 +1,285 @@
+
+         /* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color: #f2f2f2;
+    font-family: Arial, Helvetica, sans-serif;
+}
+html {
+    scroll-behavior: smooth;
+}
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: black;
+    z-index: 99;
+}
+.container {
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+.flex {
+    display: flex;
+    align-items: center;
+}
+.navbar {
+    justify-content: space-between;
+}
+.navbar a {
+    color: white;
+    text-decoration: none;
+    text-transform: capitalize;
+    display: inline-block;
+    padding: 20px 0;
+    transition: 0.2s;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.nav-link {
+    gap: 20px;
+    list-style: none;
+}
+.navbar a:hover {
+    color:salmon;
+    scale: 1.1;
+}
+.homepage {
+    position: relative;
+    height: 100vh;
+    width: 100%;
+    background: url(images/home-bg.jpg);
+    background-position: center;
+    background-size: cover;   
+}
+.homepage::before {
+    content:"" ;
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    top: 0;
+    left: 0;
+    background: rgba( 0, 0, 0, 0.4);
+}
+.homepage .content {
+    height: 85%;
+    position: relative;
+    flex-direction: column;
+    justify-content: center;
+}
+.homepage .text {
+    color: white;
+    text-align: center;
+}
+.homepage .text h1 {
+    font-size: 60px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: italic;
+}
+.homepage .text p {
+    font-family: Arial, Helvetica, sans-serif;
+    padding-top: 20px;
+    font-size: 15px;
+}
+.homepage a {
+    color: #333;
+    text-decoration: none;
+    background-color: white;
+    padding: 10px 20px;
+    margin-top: 50px;
+    border-radius: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    box-shadow: rgba(0, 0, 0, 0.3);
+    font-size: 18px;
+    transition: 0.2s;
+    border: 2px solid white;
+}
+.homepage a:hover {
+    color: white;
+    background: rgba(255, 255, 255,0.2 );
+}
+section {
+    padding-top: 80px;
+}
+.sction-title {
+    text-align: center;
+}
+.sction-title h2 {
+    margin-bottom: 20px;
+    
+}
+section h2 {
+    font-size: 2rem;
+    font-family: Arial, Helvetica, sans-serif;
+}
+section .cards {
+    margin-top: 50px;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+section .card {
+    width: calc(100% / 3 - 30px);
+    text-align: center;
+    list-style: none;
+    background-color: white;
+    padding: 40px 15px;
+    border-radius: 5px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0 ,0.2 );
+    margin-bottom: 40px;
+}
+section .cards img {
+    height: 120px;
+    width: 120px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+    transition: 0.2s;
+}
+section .cards img:hover {
+    transform: scale(1.1);
+}
+section .card p {
+    margin-top: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+section .card h3 {
+    font-family: Arial, Helvetica, sans-serif;
+    text-transform: capitalize;
+}
+/*  خلي الكارد يخفي أي زيادة من الصورة  */
+.card {
+  overflow: hidden;
+  width: 200px;  /* شكل جميل للحواف */
+}
+
+/* الصورة */
+.card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease; /* حركة ناعمة */
+  transform-origin: center;
+  border: 2px solid white;
+}
+.portfolio .card {
+    padding: 0 0 20px;
+}
+.portfolio .card img {
+    height: 240px;
+    width: 100%;
+    border-radius: 8px 8px 0 0;
+}
+
+.about .company-info {
+    margin-top: 30px;
+}
+.about .row {
+    padding: 0 10px;
+    transition: 0.2s;
+}
+.about h3 {
+    margin: 30px 0 10px;
+}
+.about ul {
+    padding-left: 20PX;
+}
+
+.contact .row {
+    margin: 60px 0 90px;
+    margin-left: 20px;
+    justify-content: space-between;
+}
+.contact .row .col {
+    padding: 0 10px;
+    width: calc(100% /2 - 50px);
+}
+.contact .row .col p {
+    color: rgb(148, 147, 147);
+    margin-bottom: 10px;
+}
+.contact .row .col p i {
+    margin-right: 10px;
+}
+.contact form input {
+    width: 100%;
+    height: 45px;
+    margin-bottom: 20px;
+    padding: 0 15px;
+    border: 1px solid black;
+    outline: none;
+}
+.contact form input:focus {
+    border: 1px solid greenyellow;
+}
+.contact form textarea {
+    padding: 15px;
+    width: 100%;
+    height: 150px;
+    border: 1px solid black;
+    outline: none;
+}
+.contact form textarea:focus {
+    border: 1px solid greenyellow;
+}
+.contact form button {
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 17px;
+    color: white;
+    margin-top: 10px;
+    border: none;
+    background-color: #333;
+    transition: 0.2s;
+    cursor: pointer;
+}
+.contact form button:hover {
+    color: greenyellow;
+    background-color: white;
+}
+.footer {
+    background-color: #333;
+    padding: 20px 0;
+    padding-left: 50px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    z-index: 99;
+}
+.footer span {
+    color: white;
+}
+/* .navbar .nav-link {
+    position: fixed;
+    left: 0;
+    top: 65px;
+    height: 100%;
+    display: block;
+    background-color: #333;
+    width: 300px;
+    padding-left: 20px;
+    margin-top: 30px;
+}
+.nav-link li {
+    font-size: 18px;
+} */
+
+
+
+
+
+
+
+
+
+    /* الموبايل */
+    @media (max-width: 480px) {
+     
+    }
+    
+    
